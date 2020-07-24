@@ -21,5 +21,6 @@ TODO: same as above
 
 ### Bibliography
 [Apple Accessory Protocol, supported devices and basic info](http://www.ipodlinux.org/Apple_Accessory_Protocol/) - iPodLinux Project, access 25.07.2020.
+
 [Basic info, custom remote connector, real world use](http://petertyser.com/motion-based-ipod-remote-control/) - Peter Tyser Blog, access 25.07.2020.
 
