@@ -7,3 +7,18 @@ Serial port was introduced in 3rd generation iPod in a form of a 4-pin remote co
 | 3rd gen           | Remote    |
 | 4th gen           | Remote    |
 | 5th gen and later | Dock      |
+
+### General info
+Serial port uses standard 8N1 serial protocol with speed of 19200 baud. Higher speeds of up to 57600 baud are supported, but 38400 baud is the highest safe value (in terms of data integrity).
+
+iPod serial works in 3.3V logic, so in order to safely connect them to other devices, voltage dividers or logic level converters are advised.
+
+### Remote connector
+TODO: describe how to and stuff
+
+### Dock connector
+TODO: same as above
+
+### Bibliography
+[Apple Accessory Protocol, supported devices and basic info](http://www.ipodlinux.org/Apple_Accessory_Protocol/) - iPodLinux Project, access 25.07.2020
+
