@@ -25,7 +25,11 @@ iPod serial works in 3.3V logic, so in order to safely connect it to other devic
 TODO: describe how to and stuff
 
 ### Dock connector
-TODO: same as above
+Playing around with serial port thru dock connector is much harder than it is with remote connector. It not only requires male connector with access to serial pins but also a correct resistor to force iPod into desired serial mode.
+
+### Apple Accessory Protocol
+
+### Trivia
 
 ### Bibliography
 [Apple Accessory Protocol, supported devices and basic info](http://www.ipodlinux.org/Apple_Accessory_Protocol/) - iPodLinux Project, access 25.07.2020.
