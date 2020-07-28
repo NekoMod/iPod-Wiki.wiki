@@ -36,7 +36,7 @@ Playing around with serial port thru dock connector is much harder than it is wi
 
 <sup>A</sup> Some sources claim that pin 11 is designed to be serial ground, but others claim that its purpose is audio switching. It's yet to be determined, but normal ground pin works fine.
 
-A 500kΩ (±5kΩ) resistor between ground and accessory indicator pin forces iPod into serial port mode. Some sources claim that 6.8kΩ resistor does the same thing, but we were unable to replicate this.
+A 500kΩ (±1kΩ) resistor between ground and accessory indicator pin forces iPod into serial port mode. Some sources claim that 6.8kΩ resistor does the same thing, but we were unable to replicate this.
 
 ## Apple Accessory Protocol
 Apple Accessory Protocol is designed for use with interactive serial devices. It consists of 3 modes:
@@ -47,7 +47,12 @@ Apple Accessory Protocol is designed for use with interactive serial devices. It
 |0x02|Simple iPod Remote        |
 |0x04|Advanced iPod Remote (AiR)|
 
-All of which have slight differences and own subsets of commands.
+All of which have slight differences and own subsets of commands. When serial cable gets connected, iPod defaults into blank mode, sometimes called "mode 0" or 0x00. It doesn't serve any purpose.
+
+### Mode switching
+Mode switch could be done from any mode into any other mode.
+
+TODO: how to
 
 ### Voice Recorder (mode 1)
 
@@ -67,7 +72,7 @@ Responses:
 ## Trivia
 * <sup>1</sup>On iPod Touch 3rd gen and iPhone 3G/3GS "This accessory is not made to work with iPhone" popup will be displayed when serial port is connected. It will also occasionally prompt user to enter Airplane Mode which is reported to completely shut down the device. AAP mode 2 commands work fine, although mode 4 commands do not.
 
-* It is possible that serial port is somehow responsible for SPDIF audio output from classic iPods. In docks having such a feature, USB is believed to transport audio data, 
+* It is possible that serial port is somehow responsible for SPDIF audio output from classic iPods. In docks having such a feature, USB is believed to transport audio data, but serial port is also used, even when no buttons or any other means of playback control are present on the dock. This needs further investigation.
 
 ## Bibliography
 [Apple Accessory Protocol, supported devices and basic info](http://www.ipodlinux.org/Apple_Accessory_Protocol/) - iPodLinux Project, access 25.07.2020.
