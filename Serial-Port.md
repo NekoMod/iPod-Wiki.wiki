@@ -39,7 +39,7 @@ Playing around with serial port thru dock connector is much harder than it is wi
 A 500kΩ (±1kΩ) resistor between ground and accessory indicator pin forces iPod into serial port mode. Some sources claim that 6.8kΩ resistor does the same thing, but we were unable to replicate this.
 
 ## Apple Accessory Protocol
-Apple Accessory Protocol is designed for use with interactive serial devices. It consists of 3 modes:
+Apple Accessory Protocol is designed for use with interactive serial devices. It consists of 4 modes:
 
 |Code|Name                      |
 |----|--------------------------|
