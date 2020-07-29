@@ -43,16 +43,17 @@ Apple Accessory Protocol is designed for use with interactive serial devices. It
 
 |Code|Name                      |
 |----|--------------------------|
+|0x00|Mode select               |
 |0x01|Voice Recorder            |
 |0x02|Simple iPod Remote        |
 |0x04|Advanced iPod Remote (AiR)|
 
-All of which have slight differences and own subsets of commands. When serial cable gets connected, iPod defaults into blank mode, sometimes called "mode 0" or 0x00. It doesn't serve any purpose.
+All of which have slight differences and own subsets of commands. When serial cable gets connected, iPod defaults into mode select. 
 
-### Mode switching
-Mode switch could be done from any mode into any other mode.
+### Mode select
+Mode select enables switching into other, more useful modes.
 
-TODO: how to
+TODO: how
 
 ### Voice Recorder (mode 1)
 
