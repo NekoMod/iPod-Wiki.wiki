@@ -1,0 +1,1 @@
+Apple Accessory Protocol (often called AAP) is a serial protocol used to communicate with external devices through serial interfaces.
