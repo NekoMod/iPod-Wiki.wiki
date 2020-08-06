@@ -41,6 +41,8 @@ A 500kΩ (±1kΩ) resistor between ground and accessory indicator pin forces iPo
 ## Trivia
 * <sup>1</sup>On iPod Touch 3rd gen and iPhone 3G/3GS "This accessory is not made to work with iPhone" popup will be displayed when serial port is connected. It will also occasionally prompt user to enter Airplane Mode which is reported to completely shut down the device. AAP mode 2 commands work fine, although mode 4 commands do not.
 
+* Apple iPod Remote was bundled with some 3rd gens - probably with these which also had dock included.
+
 * It is possible that serial port is somehow responsible for SPDIF audio output from classic iPods. In docks having such a feature, USB is believed to transport audio data, but serial port is also used, even when no buttons or any other means of playback control are present on the dock. This needs further investigation.
 
 ## Bibliography
