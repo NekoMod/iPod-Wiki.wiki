@@ -3,13 +3,15 @@ Serial port was designed to support remotes, docks and other external devices, t
 ## Support
 Serial port was introduced in 3rd generation iPod in a from of a 4-pin remote connector next to the audio jack. With 5th generation and removal of remote connector, serial port has been moved to 30-pin dock connector. Serial port in a form of a dock connector is believed to be supported by all later model iPods (and iPhones) all the way up to iPod Touch 3rd gen and iPhone 3GS<sup>1</sup>. It is unclear whether or not previous iPod generations (4th and 3rd) had serial port in their dock connectors. 1st and 2nd generation iPods hardware supports serial port, but it is not easily accessible.
 
-| Model             | Connector |
-|-------------------|-----------|
-| 1st gen           | -         |
-| 2nd gen           | -         |
-| 3rd gen           | Remote    |
-| 4th gen           | Remote    |
-| 5th gen and later | Dock      |
+| Model                       | Connector     | Features supported      |
+|-----------------------------|---------------|-------------------------|
+| 1st & 2nd gen               | -             | -                       |
+| 3rd gen                     | Remote        | Remote, voice recording |
+| 4th gen                     | Remote & Dock | Remote, voice recording |
+| >=5th gen                   | Dock          | Remote, voice recording |
+| Nano 1st gen                | Dock          | Remote                  |
+| >=Touch 1st gen             | Dock          | Remote                  |
+| >=Touch 3rd gen<sup>1</sup> | Dock          | Remote (only mode 2)    |
 
 Serial port support varies in different iPod operating systems:
 * Stock firmware - full AAP support.
@@ -25,21 +27,21 @@ iPod serial works in 3.3V logic, so in order to safely connect it to other devic
 TODO: describe how to and stuff
 
 ## Dock connector
-Playing around with serial port thru dock connector is much harder than it is with remote connector. It not only requires male connector with access to serial pins but also a correct resistor to force iPod into desired serial mode. Pins below are required for operation:
+Playing around with serial port through dock connector is much harder than it is with remote connector. It not only requires male connector with access to serial pins but also a correct resistor to force iPod into desired serial mode. Pins below are required for operation:
 
 |Pin no|Role                           |
 |------|-------------------------------|
-|1     |Ground <sup>A</sup>            |
+|1     |Ground <sup>2</sup>            |
 |12    |TX aka sending line            |
 |13    |RX aka receiving line          |
 |21    |Accessory indicator            |
-
-<sup>A</sup> Some sources claim that pin 11 is designed to be serial ground, but others claim that its purpose is audio switching. It's yet to be determined, but normal ground pin works fine.
 
 A 500kΩ (±1kΩ) resistor between ground and accessory indicator pin forces iPod into serial port mode. Some sources claim that 6.8kΩ resistor does the same thing, but we were unable to replicate this.
 
 ## Trivia
 * <sup>1</sup>On iPod Touch 3rd gen and iPhone 3G/3GS "This accessory is not made to work with iPhone" popup will be displayed when serial port is connected. It will also occasionally prompt user to enter Airplane Mode which is reported to completely shut down the device. AAP mode 2 commands work fine, although mode 4 commands do not.
+
+* <sup>2</sup>Some sources claim that pin 11 is designed to be serial ground, but others claim that its purpose is audio switching. It's yet to be determined, but normal ground pin works fine.
 
 * Apple iPod Remote was bundled with some 3rd gens - probably with these which also had dock included.
 
@@ -57,3 +59,5 @@ A 500kΩ (±1kΩ) resistor between ground and accessory indicator pin forces iPo
 [Pinout, resistor values](https://pinouts.ru/PortableDevices/ipod_pinout.shtml) - Pinouts.ru, access 28.07.2020.
 
 [Same as above](https://allpinouts.org/pinouts/connectors/portable_device/apple-ipod-ipad-and-iphone-dock/) - AllPinouts, access 28.07.2020.
+
+[Voice recorders and remotes support](https://everymac.com/systems/apple/ipod/ipod-faq/ipod-voice-recorders-microphones-remote-controls.html) - EveryMac, access 06.08.2020.
