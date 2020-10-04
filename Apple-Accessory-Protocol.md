@@ -1,4 +1,4 @@
-Apple Accessory Protocol (often called AAP) is a serial protocol used to communicate iPod with interactive external devices through serial interface. It consists of 4 modes:
+Apple Accessory Protocol (often called AAP) is a serial protocol used to communicate iPod with interactive external devices through [serial port](https://github.com/NekoMod/iPod-Wiki/wiki/Serial-Port). It consists of 4 modes:
 
 |Code|Name                      |
 |----|--------------------------|
