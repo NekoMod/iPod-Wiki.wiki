@@ -25,3 +25,6 @@ PIN LAYOUT:
 SCREEN REFRESH RATE: 47Hz VSync
 SCREEN RESOLUTION: 320x240
 PANEL MISC: TFT, QVGA
+
+#Bibliography
+http://www.electricstuff.co.uk/ipodlcd.html
