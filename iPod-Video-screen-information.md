@@ -1,5 +1,5 @@
 CONNECTOR TYPE: 0.3mm pitch ZIF FFC
-SCREEN CONTROLLER: Unknown (possibly Toshiba JBT6K98
+SCREEN CONTROLLER: Unknown (possibly Toshiba JBT6K98) 
 
 PIN LAYOUT:
 * PIN1: Unused
